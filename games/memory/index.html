@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memory Match</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <div class="bar">
+      <span>Moves <strong id="moves">0</strong></span>
+      <span>Pairs <strong id="pairs">0</strong>/8</span>
+      <button id="new" type="button">New game</button>
+    </div>
+    <ul id="grid" class="grid" aria-label="Cards"></ul>
+    <p id="msg" class="msg" role="status" aria-live="polite">Flip two cards. Find all 8 pairs in as few moves as you can.</p>
+  </main>
+  <script src="../../sdk/arcade.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

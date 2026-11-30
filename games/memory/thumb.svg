@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#2b1f5c"/>
+  <g transform="translate(40 30)">
+    <rect width="54" height="64" rx="9" fill="#b388ff"/><circle cx="27" cy="32" r="9" fill="#c9a8ff"/>
+    <rect x="66" width="54" height="64" rx="9" fill="#fff"/><text x="93" y="44" font-size="30" text-anchor="middle">🚀</text>
+    <rect x="132" width="54" height="64" rx="9" fill="#b388ff"/><circle cx="159" cy="32" r="9" fill="#c9a8ff"/>
+    <rect x="198" width="54" height="64" rx="9" fill="#b388ff"/><circle cx="225" cy="32" r="9" fill="#c9a8ff"/>
+    <rect y="76" width="54" height="64" rx="9" fill="#b388ff"/><circle cx="27" cy="108" r="9" fill="#c9a8ff"/>
+    <rect x="66" y="76" width="54" height="64" rx="9" fill="#b388ff"/><circle cx="93" cy="108" r="9" fill="#c9a8ff"/>
+    <rect x="132" y="76" width="54" height="64" rx="9" fill="#fff"/><text x="159" y="120" font-size="30" text-anchor="middle">🚀</text>
+    <rect x="198" y="76" width="54" height="64" rx="9" fill="#b388ff"/><circle cx="225" cy="108" r="9" fill="#c9a8ff"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hoops</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game">
+    <canvas id="court" aria-label="Basketball court. Drag back from the ball and let go to shoot."></canvas>
+
+    <div class="hud" aria-hidden="true">
+      <div><span class="hud-label">Score</span><span id="score" class="hud-value">0</span></div>
+      <div class="right"><span class="hud-label">Time</span><span id="time" class="hud-value">45</span></div>
+    </div>
+
+    <div id="overlay" class="overlay">
+      <div class="panel">
+        <h1 id="ov-title">Hoops</h1>
+        <p id="ov-text">Drag back from the ball, aim, and let go. Baskets from behind the line are worth 3, and a clean swish earns a bonus point. You have 45 seconds.</p>
+        <button id="ov-btn" type="button">Start</button>
+      </div>
+    </div>
+    <p id="sr" class="sr-only" aria-live="polite"></p>
+  </div>
+
+  <script src="../../sdk/arcade.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

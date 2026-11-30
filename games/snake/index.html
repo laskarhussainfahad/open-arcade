@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <div class="bar">
+      <span>Length <strong id="score">0</strong></span>
+      <span id="hint">Arrows, WASD or swipe</span>
+    </div>
+    <div class="board-wrap">
+      <canvas id="board" width="400" height="400" aria-label="Snake board"></canvas>
+      <div id="overlay" class="overlay">
+        <h1 id="ov-title">Snake</h1>
+        <p id="ov-text">Eat the berries and grow. Don't bite your own tail.</p>
+        <button id="ov-btn" type="button">Start</button>
+      </div>
+    </div>
+    <div class="pad" aria-label="Direction buttons">
+      <button data-dir="up" aria-label="Up">▲</button>
+      <button data-dir="left" aria-label="Left">◀</button>
+      <button data-dir="down" aria-label="Down">▼</button>
+      <button data-dir="right" aria-label="Right">▶</button>
+    </div>
+  </main>
+  <script src="../../sdk/arcade.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

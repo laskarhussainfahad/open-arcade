@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Your game lives in this page. It runs inside a frame on the arcade,
+       so make it fill the window and work with both a mouse and a finger. -->
+  <main class="game">
+    <h1>Click Counter</h1>
+    <p>A tiny example game: click as many times as you can in 5 seconds.</p>
+    <button id="btn" type="button">Start</button>
+    <p id="msg" role="status" aria-live="polite"></p>
+  </main>
+
+  <!-- The arcade SDK: gives you Arcade.submitScore() and Arcade.getBest() -->
+  <script src="../../sdk/arcade.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "title": "Click Counter",
+  "description": "One sentence about your game. Keep it under 90 characters.",
+  "author": { "name": "Your Name", "github": "your-github-username" },
+  "tags": ["Quick"],
+  "color": "#FFC233",
+  "controls": "How to play, in one sentence.",
+  "score": { "label": "clicks", "better": "higher" }
+}

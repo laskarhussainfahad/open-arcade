@@ -1,0 +1,9 @@
+{
+  "title": "Snake",
+  "description": "The classic. Eat berries, grow longer, and keep away from your own tail.",
+  "author": { "name": "Fahad", "github": "laskarhussainfahad" },
+  "tags": ["Classic", "Arcade"],
+  "color": "#9EF01A",
+  "controls": "Arrow keys or WASD. On a phone, swipe the board or use the buttons.",
+  "score": { "label": "berries", "better": "higher" }
+}

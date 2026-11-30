@@ -1,0 +1,9 @@
+{
+  "title": "Reaction Time",
+  "description": "Wait for green, then tap as fast as you can. Five rounds, average wins.",
+  "author": { "name": "Fahad", "github": "laskarhussainfahad" },
+  "tags": ["Reflex", "Quick"],
+  "color": "#19C37D",
+  "controls": "Click, tap, or press Space when the screen turns green.",
+  "score": { "label": "ms", "better": "lower" }
+}

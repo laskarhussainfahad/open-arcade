@@ -1,0 +1,9 @@
+{
+  "title": "Memory Match",
+  "description": "Flip cards and find the 8 pairs in as few moves as you can.",
+  "author": { "name": "Fahad", "github": "laskarhussainfahad" },
+  "tags": ["Puzzle", "Brain"],
+  "color": "#B388FF",
+  "controls": "Click or tap a card to flip it. Tab and Enter work too.",
+  "score": { "label": "moves", "better": "lower" }
+}

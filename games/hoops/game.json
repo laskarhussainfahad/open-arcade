@@ -1,0 +1,9 @@
+{
+  "title": "Hoops",
+  "description": "Drag, aim and shoot. Score as many baskets as you can in 45 seconds.",
+  "author": { "name": "Fahad", "github": "laskarhussainfahad" },
+  "tags": ["Sports", "Skill"],
+  "color": "#FF8A3D",
+  "controls": "Drag back from the ball and let go to shoot. Works with a mouse or a finger.",
+  "score": { "label": "points", "better": "higher" }
+}

@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { display: grid; place-items: center; font-family: system-ui, sans-serif; background: #1c2554; color: #fff; text-align: center; }
+.game { padding: 24px; }
+button { padding: 14px 32px; border: 0; border-radius: 999px; font: inherit; font-size: 20px; font-weight: 800; background: #ffc233; color: #1c2554; cursor: pointer; }
+button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reaction Time</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="pad" class="pad" type="button" data-state="idle">
+    <span id="big" class="big">Reaction Time</span>
+    <span id="small" class="small">Tap when the screen turns green. 5 rounds. Tap anywhere to start.</span>
+    <span id="dots" class="dots" aria-hidden="true"></span>
+  </button>
+  <p id="sr" class="sr-only" aria-live="assertive"></p>
+  <script src="../../sdk/arcade.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

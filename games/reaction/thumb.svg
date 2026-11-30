@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="160" height="200" fill="#e0344f"/><rect x="160" width="160" height="200" fill="#19c37d"/>
+  <text x="80" y="108" font-family="system-ui,sans-serif" font-weight="900" font-size="22" fill="#fff" text-anchor="middle">wait…</text>
+  <text x="240" y="112" font-family="system-ui,sans-serif" font-weight="900" font-size="34" fill="#fff" text-anchor="middle">TAP!</text>
+  <text x="240" y="146" font-family="system-ui,sans-serif" font-weight="700" font-size="16" fill="#fff" opacity=".85" text-anchor="middle">214 ms</text>
+</svg>

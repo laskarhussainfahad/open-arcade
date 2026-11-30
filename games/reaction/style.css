@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { font-family: system-ui, sans-serif; }
+.pad { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; border: 0; font: inherit; color: #fff; cursor: pointer; text-align: center; touch-action: manipulation; -webkit-tap-highlight-color: transparent; transition: background-color 0.08s; }
+.pad:focus-visible { outline: 4px solid #fff; outline-offset: -10px; }
+.pad[data-state="idle"], .pad[data-state="result"], .pad[data-state="done"] { background: #2d5bff; }
+.pad[data-state="wait"] { background: #e0344f; }
+.pad[data-state="go"] { background: #19c37d; }
+.pad[data-state="early"] { background: #f29d0a; }
+.big { font-size: clamp(36px, 9vw, 72px); font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; }
+.small { max-width: 34ch; font-size: 17px; opacity: 0.9; }
+.dots { display: flex; gap: 8px; min-height: 12px; }
+.dots i { width: 12px; height: 12px; border-radius: 50%; background: rgb(255 255 255 / 0.3); }
+.dots i.on { background: #fff; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
