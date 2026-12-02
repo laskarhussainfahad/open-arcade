@@ -7,7 +7,7 @@
 <p align="center"><b>Small games anyone can play, and anyone can add.</b></p>
 
 <p align="center">
-  <a href="#play">Play</a>
+  <a href="https://open-arcade-ld15.vercel.app"><b>Play it live</b></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="CONTRIBUTING.md">Add a game</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
@@ -22,7 +22,7 @@ It's also built to grow. **Every game is one folder**, so adding a new one means
 
 ## Play
 
-Open the site, pick a cartridge, play. Your best score for each game is saved on your device.
+Open **[the arcade](https://open-arcade-ld15.vercel.app)**, pick a cartridge, play. Your best score for each game is saved on your device.
 
 | Game | What it is |
 | --- | --- |
